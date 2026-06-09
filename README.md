@@ -3,6 +3,8 @@
 A JIRA-connected agentic AI workflow that automatically detects 
 mid-sprint scope creep and generates impact reports in Google Sheets.
 
+## Live Workflow
+View Live Workflow: https://saidileep.app.n8n.cloud/workflow/HO6hOdpOUvpvph6S 
 ## What It Does
 
 - **Connects to JIRA API** — pulls live sprint data automatically
