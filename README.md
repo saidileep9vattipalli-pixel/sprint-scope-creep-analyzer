@@ -1,4 +1,4 @@
-# Sprint Scope Creep Analyzer
+# Automated API Payload & Metrics Pipeline
 
 A JIRA-connected agentic AI workflow that automatically detects 
 mid-sprint scope creep and generates impact reports in Google Sheets.
